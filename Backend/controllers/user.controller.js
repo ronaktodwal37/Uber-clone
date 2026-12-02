@@ -17,7 +17,7 @@ module.exports.registerUser = async (req,res,next) => {
     const user = await userService.createUser({
         // firstname:fullname.firstname,
         // lastname:fullname.lastname,
-        email,
+        // email,
         password:hashPassword,
     });
 
