@@ -10,7 +10,7 @@ module.exports.registerUser = async (req,res,next) => {
         return res.status(400).json({errors:errors.array()});
     }
 
-    const {fullname,email,password}= req.body;
+    // const {fullname,email,password}= req.body;
 
     const hashPassword = await userModel.hashPassword(password);
 
