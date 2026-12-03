@@ -2,7 +2,7 @@
 // const bcrypt = require('bcrypt');
 // const jwt = require('jsonwebtoken');
 
-module.exports.authUser = async(req,res,next) => {
+// module.exports.authUser = async(req,res,next) => {
     // const token = req.cookies.token || req.headers.authorization.split(' ')[ 1 ];
 
     // if(!token){
@@ -22,4 +22,4 @@ module.exports.authUser = async(req,res,next) => {
     catch(err){
         return res.status(401).json({message:'Unauthorized'});
     }
-}
+// }
