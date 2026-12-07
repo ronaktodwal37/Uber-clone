@@ -7,7 +7,7 @@ dotenv.config();
 // const connectToDb = require('./db/db');
 // const userRoutes = require('./routes/user.routes')
 
-connectToDb();
+// connectToDb();
 
 app.use(cors());
 app.use(express.json());
