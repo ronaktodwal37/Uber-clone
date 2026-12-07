@@ -18,6 +18,6 @@ dotenv.config();
     // res.send('Hello World');
 // });
 
-app.use('/users',userRoutes);
+// app.use('/users',userRoutes);
 
 module.exports = app;
