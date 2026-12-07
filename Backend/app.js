@@ -20,4 +20,4 @@ dotenv.config();
 
 // app.use('/users',userRoutes);
 
-module.exports = app;
+// module.exports = app;
