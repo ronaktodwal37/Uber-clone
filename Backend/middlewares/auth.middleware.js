@@ -19,7 +19,7 @@ module.exports.authUser = async(req,res,next) => {
 
         return next();
     }
-    // catch(err){
-        // return res.status(401).json({message:'Unauthorized'});
-    // }
+    catch(err){
+        return res.status(401).json({message:'Unauthorized'});
+    }
 }
