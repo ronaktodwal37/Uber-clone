@@ -12,12 +12,12 @@ module.exports.authUser = async(req,res,next) => {
     
 
     try{
-        // const decoded = jwt.verify(token,process.env.JWT_SECRET);
-        // const user = await userModel.findById(decoded._id)
+        const decoded = jwt.verify(token,process.env.JWT_SECRET);
+        const user = await userModel.findById(decoded._id)
 
-        // req.user = user;
+        req.user = user;
 
-        // return next();
+        return next();
     }
     // catch(err){
         // return res.status(401).json({message:'Unauthorized'});
